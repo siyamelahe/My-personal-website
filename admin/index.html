@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Admin — Siyam Elahi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+  <!-- LOGIN -->
+  <section class="login" id="loginView" hidden>
+    <form class="login-card" id="loginForm">
+      <div class="logo"><i class="fa-solid fa-lock"></i></div>
+      <h1>Admin sign in</h1>
+      <p class="muted">Manage your portfolio content.</p>
+      <label>Username<input name="username" autocomplete="username" required autofocus></label>
+      <label>Password<input name="password" type="password" autocomplete="current-password" required></label>
+      <p class="err" id="loginErr" role="alert"></p>
+      <button class="btn primary" type="submit">Sign in</button>
+      <a class="back" href="/"><i class="fa-solid fa-arrow-left"></i> Back to website</a>
+    </form>
+  </section>
+
+  <!-- APP -->
+  <div class="app" id="appView" hidden>
+    <aside class="side" id="side">
+      <div class="side-brand"><span class="dot"></span> Siyam <small>Admin</small></div>
+      <nav id="menu"></nav>
+      <div class="side-foot">
+        <a href="/" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> View website</a>
+        <button id="logout"><i class="fa-solid fa-right-from-bracket"></i> Sign out</button>
+      </div>
+    </aside>
+    <div class="main">
+      <header class="top">
+        <button class="menu-btn" id="menuBtn" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+        <h1 id="title">Overview</h1>
+        <div class="top-actions" id="topActions"></div>
+      </header>
+      <main id="view" class="view"></main>
+    </div>
+  </div>
+
+  <!-- MODAL -->
+  <div class="modal" id="modal" hidden>
+    <form class="sheet" id="modalForm" novalidate>
+      <header><h2 id="modalTitle"></h2><button type="button" class="x" id="modalClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button></header>
+      <div class="fields" id="modalFields"></div>
+      <p class="err" id="modalErr" role="alert"></p>
+      <footer><button type="button" class="btn ghost" id="modalCancel">Cancel</button><button type="submit" class="btn primary" id="modalSave">Save</button></footer>
+    </form>
+  </div>
+
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+  <script src="/admin/admin.js"></script>
+</body>
+</html>

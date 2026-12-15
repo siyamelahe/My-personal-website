@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chowdhury Siyam Elahi — Youth Leader &amp; Frontend Developer</title>
+  <meta name="description" content="Portfolio of Chowdhury Siyam Elahi — Youth Leader, frontend developer and CSE student from Chittagong, Bangladesh.">
+  <meta name="theme-color" content="#07070d">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
+  <link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <a href="#home" class="brand"><span class="brand-dot"></span><span data-p="name">Siyam Elahi</span></a>
+    <nav class="links" id="links" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#works">Works</a>
+      <a href="#activities">Activities</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="theme" aria-label="Toggle light / dark theme"><i class="fa-solid fa-moon"></i></button>
+      <a href="#contact" class="btn btn-sm btn-primary hide-sm">Hire me</a>
+      <button class="icon-btn burger" id="burger" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <span class="pill reveal"><span class="live"></span><span id="availability">Available for freelance</span></span>
+          <h1 class="reveal">Hi, I'm <span class="grad" data-p="name">Chowdhury Siyam Elahi</span></h1>
+          <p class="typed reveal">I'm a <span id="typed"></span><span class="caret"></span></p>
+          <p class="lead reveal" data-p="tagline">I build visually captivating, highly functional websites.</p>
+          <div class="cta reveal">
+            <a href="#works" class="btn btn-primary">View my work <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="#" class="btn btn-ghost" id="cvBtn" download><i class="fa-solid fa-download"></i> Download CV</a>
+          </div>
+          <div class="socials reveal" id="socials"></div>
+        </div>
+
+        <div class="hero-art reveal">
+          <div class="avatar-wrap">
+            <div class="ring"></div>
+            <div class="avatar">
+              <img id="avatar" src="/image/Siyam_e.png" alt="Portrait of Chowdhury Siyam Elahi" width="440" height="440">
+              <span class="initials" id="initials">CS</span>
+            </div>
+            <div class="chip chip-a"><i class="fa-brands fa-figma"></i> Youth Leader</div>
+            <div class="chip chip-b"><i class="fa-solid fa-code"></i> Frontend</div>
+            <div class="chip chip-c"><i class="fa-brands fa-wordpress"></i> Climate Activist</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="wrap stats reveal">
+        <div class="stat"><b data-count="2" data-suffix="+">0</b><span>Years experience</span></div>
+        <div class="stat"><b id="stProjects" data-count="0">0</b><span>Projects</span></div>
+        <div class="stat"><b id="stActivities" data-count="0">0</b><span>Activities</span></div>
+        <div class="stat"><b data-count="100" data-suffix="%">0</b><span>Commitment</span></div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Scroll down"><i class="fa-solid fa-chevron-down"></i></a>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="track">
+        <span><i class="devicon-html5-plain"></i> HTML5</span><span><i class="devicon-css3-plain"></i> CSS3</span><span><i class="devicon-sass-original"></i> SCSS</span><span><i class="devicon-javascript-plain"></i> JavaScript</span><span><i class="devicon-react-original"></i> React</span><span><i class="devicon-tailwindcss-original"></i> Tailwind</span><span><i class="devicon-bootstrap-plain"></i> Bootstrap</span><span><i class="devicon-wordpress-plain"></i> WordPress</span><span><i class="devicon-figma-plain"></i> Figma</span><span><i class="devicon-photoshop-plain"></i> Photoshop</span><span><i class="devicon-illustrator-plain"></i> Illustrator</span><span><i class="devicon-github-original"></i> GitHub</span>
+        <span><i class="devicon-html5-plain"></i> HTML5</span><span><i class="devicon-css3-plain"></i> CSS3</span><span><i class="devicon-sass-original"></i> SCSS</span><span><i class="devicon-javascript-plain"></i> JavaScript</span><span><i class="devicon-react-original"></i> React</span><span><i class="devicon-tailwindcss-original"></i> Tailwind</span><span><i class="devicon-bootstrap-plain"></i> Bootstrap</span><span><i class="devicon-wordpress-plain"></i> WordPress</span><span><i class="devicon-figma-plain"></i> Figma</span><span><i class="devicon-photoshop-plain"></i> Photoshop</span><span><i class="devicon-illustrator-plain"></i> Illustrator</span><span><i class="devicon-github-original"></i> GitHub</span>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="wrap">
+        <div class="head reveal"><span class="eyebrow">01 — About</span><h2>Design meets <span class="grad">engineering</span></h2></div>
+        <div class="about-grid">
+          <div class="reveal">
+            <p class="about-text" data-p="about"></p>
+            <ul class="facts" id="facts"></ul>
+          </div>
+          <div class="card skills reveal">
+            <h3>My skills</h3>
+            <div class="tabs" role="tablist">
+              <button class="tab on" data-tab="design" role="tab">Design</button>
+              <button class="tab" data-tab="code" role="tab">Programming</button>
+            </div>
+            <div class="skill-grid" id="tab-design">
+              <div class="skill"><i class="devicon-figma-plain colored"></i><span>Figma</span></div>
+              <div class="skill"><i class="devicon-photoshop-plain colored"></i><span>Photoshop</span></div>
+              <div class="skill"><i class="devicon-illustrator-plain colored"></i><span>Illustrator</span></div>
+              <div class="skill"><i class="fa-solid fa-envelope-open-text"></i><span>Email Signatures</span></div>
+            </div>
+            <div class="skill-grid" id="tab-code" hidden>
+              <div class="skill"><i class="devicon-html5-plain colored"></i><span>HTML5</span></div>
+              <div class="skill"><i class="devicon-css3-plain colored"></i><span>CSS3</span></div>
+              <div class="skill"><i class="devicon-sass-original colored"></i><span>SCSS</span></div>
+              <div class="skill"><i class="devicon-javascript-plain colored"></i><span>JavaScript</span></div>
+              <div class="skill"><i class="devicon-react-original colored"></i><span>React</span></div>
+              <div class="skill"><i class="devicon-tailwindcss-original colored"></i><span>Tailwind</span></div>
+              <div class="skill"><i class="devicon-bootstrap-plain colored"></i><span>Bootstrap</span></div>
+              <div class="skill"><i class="devicon-wordpress-plain colored"></i><span>WordPress</span></div>
+              <div class="skill"><i class="devicon-github-original"></i><span>GitHub</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="two-col">
+          <div class="reveal">
+            <h3 class="sub">Experience</h3>
+            <div class="timeline">
+              <div class="t-item"><i class="fa-solid fa-code"></i><div><h4>Web Development</h4><p>HTML5, CSS3/SCSS and JavaScript for responsive, interactive websites.</p></div></div>
+              <div class="t-item"><i class="fa-solid fa-pen-ruler"></i><div><h4>UI/UX Design</h4><p>Figma and Adobe Creative Suite for modern, user-friendly layouts and prototypes.</p></div></div>
+              <div class="t-item"><i class="fa-solid fa-envelope-open-text"></i><div><h4>Email Signature Design</h4><p>Custom HTML email signatures compatible with Gmail, Outlook, Apple Mail and mobile.</p></div></div>
+              <div class="t-item"><i class="fa-brands fa-github"></i><div><h4>Version Control</h4><p>Git &amp; GitHub for managing code, repositories and collaboration.</p></div></div>
+              <div class="t-item"><i class="fa-solid fa-lightbulb"></i><div><h4>Problem Solving</h4><p>Analysing project needs and shipping creative, practical solutions.</p></div></div>
+              <div class="t-item"><i class="fa-solid fa-people-group"></i><div><h4>Communication &amp; Teamwork</h4><p>Working with local organisations and clubs towards shared goals.</p></div></div>
+            </div>
+          </div>
+          <div class="reveal">
+            <h3 class="sub">Education</h3>
+            <div class="timeline">
+              <div class="t-item"><i class="fa-solid fa-graduation-cap"></i><div><h4>B.Sc. in Computer Science &amp; Engineering</h4><p>International Islamic University Chittagong (IIUC)</p><small>Ongoing · 4th Year</small></div></div>
+              <div class="t-item"><i class="fa-solid fa-book-open"></i><div><h4>HSC — Science</h4><p>Omargani M.E.S. College</p><small>2020 – 2022</small></div></div>
+              <div class="t-item"><i class="fa-solid fa-school"></i><div><h4>SSC — Science</h4><p>Teknaf Model Pilot High School</p><small>2015 – 2020</small></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services">
+      <div class="wrap">
+        <div class="head reveal"><span class="eyebrow">02 — Services</span><h2>What I can <span class="grad">build for you</span></h2></div>
+        <div class="grid-3">
+          <article class="card service reveal"><span class="num">01</span><i class="fa-solid fa-laptop-code"></i><h3>Web Design &amp; Development</h3><p>Professional, fully responsive and user-friendly websites — portfolios, landing pages and business sites tailored to your goals.</p></article>
+          <article class="card service reveal"><span class="num">02</span><i class="fa-solid fa-envelope-open-text"></i><h3>Email Signature</h3><p>Custom, clickable HTML email signatures that look professional on every device and email platform.</p></article>
+          <article class="card service reveal"><span class="num">03</span><i class="fa-solid fa-wand-magic-sparkles"></i><h3>Frontend Development</h3><p>Designs turned into fast, optimised, easy-to-maintain sites with HTML, CSS/SCSS, JavaScript, Tailwind or Bootstrap.</p></article>
+          <article class="card service reveal"><span class="num">04</span><i class="fa-brands fa-wordpress"></i><h3>WordPress Developer</h3><p>Custom WordPress sites and responsive themes, plugin integration, performance and security tuning.</p></article>
+          <article class="card service reveal"><span class="num">05</span><i class="fa-solid fa-screwdriver-wrench"></i><h3>Maintenance &amp; Fixes</h3><p>Keep your site updated, secure and bug-free — fixes, new features and performance improvements.</p></article>
+          <article class="card service reveal"><span class="num">06</span><i class="fa-solid fa-bug"></i><h3>Defect Tracking</h3><p>Finding, documenting and resolving defects with structured tracking for smoother workflows and higher quality.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORKS -->
+    <section class="section" id="works">
+      <div class="wrap">
+        <div class="head reveal"><span class="eyebrow">03 — Portfolio</span><h2>Selected <span class="grad">works</span></h2></div>
+        <div class="filters reveal" id="workFilters"></div>
+        <div class="grid-3 works" id="workList"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div>
+      </div>
+    </section>
+
+    <!-- ACTIVITIES -->
+    <section class="section" id="activities">
+      <div class="wrap narrow">
+        <div class="head reveal"><span class="eyebrow">04 — Activities</span><h2>What I've been <span class="grad">up to</span></h2></div>
+        <div class="feed" id="activityList"></div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section" id="gallery">
+      <div class="wrap">
+        <div class="head reveal"><span class="eyebrow">05 — Gallery</span><h2>Moments &amp; <span class="grad">memories</span></h2></div>
+        <div class="filters reveal" id="galleryFilters"></div>
+        <div class="masonry" id="galleryList"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="wrap">
+        <div class="head reveal"><span class="eyebrow">06 — Contact</span><h2>Let's talk <span class="grad">together</span></h2></div>
+        <div class="contact-grid">
+          <div class="reveal">
+            <p class="about-text">Have a project in mind, or just want to say hello? Send me a message and I'll get back to you soon.</p>
+            <div class="info">
+              <a class="info-row" id="cAddress" href="#"><i class="fa-solid fa-location-dot"></i><span><small>Address</small><b data-p="address"></b></span></a>
+              <a class="info-row" id="cMail" href="#"><i class="fa-solid fa-envelope"></i><span><small>Email</small><b data-p="email"></b></span></a>
+              <a class="info-row" id="cPhone" href="#"><i class="fa-solid fa-phone"></i><span><small>Phone</small><b data-p="phone"></b></span></a>
+            </div>
+          </div>
+          <form class="card form reveal" id="contactForm" novalidate>
+            <div class="row2">
+              <label>Name<input name="name" required maxlength="120" autocomplete="name" placeholder="Your name"></label>
+              <label>Email<input name="email" type="email" required maxlength="200" autocomplete="email" placeholder="you@email.com"></label>
+            </div>
+            <div class="row2">
+              <label>Phone <em>(optional)</em><input name="phone" maxlength="40" autocomplete="tel" placeholder="+880…"></label>
+              <label>Service
+                <select name="service">
+                  <option value="">Choose a service</option>
+                  <option>Web Design &amp; Development</option><option>Email Signature</option><option>Frontend Development</option><option>WordPress</option><option>Maintenance &amp; Fixes</option><option>Other</option>
+                </select>
+              </label>
+            </div>
+            <label>Message<textarea name="message" rows="5" required maxlength="4000" placeholder="Tell me about your project…"></textarea></label>
+            <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <button class="btn btn-primary" type="submit" id="sendBtn">Send message <i class="fa-solid fa-paper-plane"></i></button>
+            <p class="form-msg" id="formMsg" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>© <span id="year"></span> <span data-p="name"></span>. Crafted with care in Chittagong.</p>
+      <a href="#home" class="to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lb-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <button class="lb-nav lb-prev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+    <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+    <button class="lb-nav lb-next" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+  </div>
+
+  <script src="/js/site.js"></script>
+</body>
+</html>
